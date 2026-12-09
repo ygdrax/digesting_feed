@@ -70,7 +70,7 @@
             <small class="text-muted">
                 <span id="statsText">
                     
-                    25 articles from 14 sources • Updated 2026-12-08 20:00:54
+                    25 articles from 13 sources • Updated 2026-12-09 23:04:35
                     
                 </span>
             </small>
@@ -82,11 +82,7 @@
             <select id="sourceFilter" class="form-select w-auto d-inline-block">
                 <option value="all">All Sources</option>
                 
-                <option value="Amazon AWS">Amazon AWS</option>
-                
                 <option value="Cloudflare">Cloudflare</option>
-                
-                <option value="CNCF">CNCF</option>
                 
                 <option value="Docker">Docker</option>
                 
@@ -94,9 +90,11 @@
                 
                 <option value="Engineering at Meta">Engineering at Meta</option>
                 
-                <option value="Kubernetes">Kubernetes</option>
+                <option value="GitLab">GitLab</option>
                 
-                <option value="Lyft Engineering">Lyft Engineering</option>
+                <option value="HashiCorp">HashiCorp</option>
+                
+                <option value="Kubernetes">Kubernetes</option>
                 
                 <option value="Microsoft Azure">Microsoft Azure</option>
                 
@@ -106,152 +104,20 @@
                 
                 <option value="Red Hat">Red Hat</option>
                 
-                <option value="Slack Engineering">Slack Engineering</option>
+                <option value="Sentry">Sentry</option>
                 
-                <option value="Spotify Engineering">Spotify Engineering</option>
+                <option value="Snyk">Snyk</option>
                 
             </select>
         </div>
 
         <ul class="list-group" id="articleList">
             
-            <li class="list-group-item mb-2" data-source="Amazon AWS" data-date="2026-12-08">
-                <a href="https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/" target="_blank" class="fw-bold text-decoration-none">
-                    [Amazon AWS] AWS is making a higher standard of security possible
+            <li class="list-group-item mb-2" data-source="Netflix" data-date="2026-12-09">
+                <a href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss-c3aeaf49d8a4------2" target="_blank" class="fw-bold text-decoration-none">
+                    [Netflix] How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet
                 </a>
-                <p class="mb-1 small text-light">This week at AWS re:Invent, we introduced new capabilities that help customers put this advantage to work.</p>
-                <small class="text-secondary">
-                    
-                    Amazon AWS
-                    
-                </small>
-            </li>
-            
-            <li class="list-group-item mb-2" data-source="Kubernetes" data-date="2026-12-08">
-                <a href="https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/" target="_blank" class="fw-bold text-decoration-none">
-                    [Kubernetes] Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention
-                </a>
-                <p class="mb-1 small text-light">CPU utilization is one of the first things I check when investigating performance issues. 51 of its two CPUs, leaving three quarters idle; kubectl top shows 12% because Kubernetes counts four CPUs of capacity.</p>
-                <small class="text-secondary">
-                    
-                    Kubernetes
-                    
-                </small>
-            </li>
-            
-            <li class="list-group-item mb-2" data-source="Kubernetes" data-date="2026-12-08">
-                <a href="https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/" target="_blank" class="fw-bold text-decoration-none">
-                    [Kubernetes] Kubernetes v1.38 Sneak Peek
-                </a>
-                <p class="mb-1 small text-light">New features and deprecations are also announced in the Kubernetes release notes. You can see the announcements of changes in the release notes for: Kubernetes v1.</p>
-                <small class="text-secondary">
-                    
-                    Kubernetes
-                    
-                </small>
-            </li>
-            
-            <li class="list-group-item mb-2" data-source="Kubernetes" data-date="2026-12-08">
-                <a href="https://kubernetes.io/blog/2026/11/16/ipvs-removal/" target="_blank" class="fw-bold text-decoration-none">
-                    [Kubernetes] Scheduling the removal of the kube-proxy IPVS backend
-                </a>
-                <p class="mb-1 small text-light">The control-plane problem was solved by not rewriting the entire ruleset on every update. (The kernel IPVS API doesn’t have a way of doing batch updates anyway, so this was essentially forced.</p>
-                <small class="text-secondary">
-                    
-                    Kubernetes
-                    
-                </small>
-            </li>
-            
-            <li class="list-group-item mb-2" data-source="Kubernetes" data-date="2026-12-08">
-                <a href="https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/" target="_blank" class="fw-bold text-decoration-none">
-                    [Kubernetes] Announcing the Workload Conformance Working Group
-                </a>
-                <p class="mb-1 small text-light">An upgrade can break an application that still depends on a removed API version. Kubernetes already documents much of this, including security and handling disruptions.</p>
-                <small class="text-secondary">
-                    
-                    Kubernetes
-                    
-                </small>
-            </li>
-            
-            <li class="list-group-item mb-2" data-source="CNCF" data-date="2026-12-08">
-                <a href="https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/" target="_blank" class="fw-bold text-decoration-none">
-                    [CNCF] Is your language runtime part of the app or part of the platform?
-                </a>
-                <p class="mb-1 small text-light">com/apps/api@sha256:<app-digest> pullPolicy: IfNotPresent The runtime and the application now have independent digests and can be updated independently, using only upstream Kubernetes.</p>
-                <small class="text-secondary">
-                    
-                    CNCF
-                    
-                </small>
-            </li>
-            
-            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-08">
-                <a href="https://blog.cloudflare.com/ai-discovery/" target="_blank" class="fw-bold text-decoration-none">
-                    [Cloudflare] Making sites using Cloudflare easier to find
-                </a>
-                <p class="mb-1 small text-light">A new setting, Share site and page insights, helps your site get discovered, and helps search and AI services keep up as it changes.</p>
-                <small class="text-secondary">
-                    
-                    Cloudflare
-                    
-                </small>
-            </li>
-            
-            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-08">
-                <a href="https://blog.cloudflare.com/pq-is-still-safe/" target="_blank" class="fw-bold text-decoration-none">
-                    [Cloudflare] Post-quantum cryptography is still safe
-                </a>
-                <p class="mb-1 small text-light">This research is purely theoretical, and does not impact the security of deployed cryptosystems. Your encrypted data and Internet connections are still safe, and so is your infrastructure protected by Cloudflare.</p>
-                <small class="text-secondary">
-                    
-                    Cloudflare
-                    
-                </small>
-            </li>
-            
-            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-08">
-                <a href="https://blog.cloudflare.com/search-for-agents/" target="_blank" class="fw-bold text-decoration-none">
-                    [Cloudflare] Introducing Search for Agents
-                </a>
-                <p class="mb-1 small text-light">q=cloudflare+artifacts" # Search results for: "cloudflare artifacts" ## docs/artifacts/api/workers-binding/index. 951) # Artifacts · Cloudflare Artifacts docs Store, version, and share filesystem artifacts across Workers, APIs, and Git-compatible tools.</p>
-                <small class="text-secondary">
-                    
-                    Cloudflare
-                    
-                </small>
-            </li>
-            
-            <li class="list-group-item mb-2" data-source="Slack Engineering" data-date="2026-12-08">
-                <a href="https://slack.engineering/shipyard-how-we-built-slacks-next-generation-ec2-platform/" target="_blank" class="fw-bold text-decoration-none">
-                    [Slack Engineering] Shipyard: How We Built Slack’s Next-Generation EC2 Platform
-                </a>
-                <p class="mb-1 small text-light">This flexibility allows teams to optimize for cost, performance, or compatibility without needing separate platform implementations. When foundational components need to change—such as a security patch, monitoring update, or networking improvement—a new slack-zero image is produced.</p>
-                <small class="text-secondary">
-                    
-                    Slack Engineering
-                    
-                </small>
-            </li>
-            
-            <li class="list-group-item mb-2" data-source="Dropbox Tech" data-date="2026-12-08">
-                <a href="https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience" target="_blank" class="fw-bold text-decoration-none">
-                    [Dropbox Tech] How AI-assisted development helped us build the new Dropbox experience
-                </a>
-                <p class="mb-1 small text-light">A web feature could depend on services that desktop didn’t provide in the same way. Next, we needed a way to keep improving both applications without rebuilding the same features twice.</p>
-                <small class="text-secondary">
-                    
-                    Dropbox Tech
-                    
-                </small>
-            </li>
-            
-            <li class="list-group-item mb-2" data-source="Netflix" data-date="2026-12-08">
-                <a href="https://netflixtechblog.medium.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss-c3aeaf49d8a4------2" target="_blank" class="fw-bold text-decoration-none">
-                    [Netflix] How Netflix Sees Inside GenAI Requests
-                </a>
-                <p class="mb-1 small text-light">The capture problemOperational signals are not enoughNetflix has broadly adopted service mesh in recent years. The limits of a consistent observation pointNetflix provides centralized gateways for GenAI platform primitives, including models and tools.</p>
+                <p class="mb-1 small text-light">It allows for integrating lower fidelity media entering a production ACES pipeline. It is essentially a video restoration and upscaling model that addresses shortcomings of off-the-shelf models.</p>
                 <small class="text-secondary">
                     
                     Netflix
@@ -259,11 +125,11 @@
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Netflix" data-date="2026-12-08">
-                <a href="https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss-c3aeaf49d8a4------2" target="_blank" class="fw-bold text-decoration-none">
-                    [Netflix] Engineering AI Discover
+            <li class="list-group-item mb-2" data-source="Netflix" data-date="2026-12-09">
+                <a href="https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss-c3aeaf49d8a4------2" target="_blank" class="fw-bold text-decoration-none">
+                    [Netflix] Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System
                 </a>
-                <p class="mb-1 small text-light">This post covers the challenges we designed for and the key decisions we made along the way. Reshaping them took careful work, because agentic orchestration challenges many long-standing assumptions of distributed systems.</p>
+                <p class="mb-1 small text-light">Our new approach tackles both problems at once. 86, and the new factuality service’s explanations now show ~82% overlap with human rationales (up from ~69%).</p>
                 <small class="text-secondary">
                     
                     Netflix
@@ -271,11 +137,11 @@
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Microsoft Azure" data-date="2026-12-08">
-                <a href="https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/" target="_blank" class="fw-bold text-decoration-none">
-                    [Microsoft Azure] Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI
+            <li class="list-group-item mb-2" data-source="Microsoft Azure" data-date="2026-12-09">
+                <a href="https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/" target="_blank" class="fw-bold text-decoration-none">
+                    [Microsoft Azure] Microsoft and Oracle bring agentic AI into flow of enterprise work
                 </a>
-                <p class="mb-1 small text-light">And because we’re evolving the open, cloud-native platform you already rely on, you don’t have to start over. Build AI with Microsoft Foundry in a fully managed experience and run it at scale with Azure Kubernetes Service (AKS) when you need more control over performance, security, and cost.</p>
+                <p class="mb-1 small text-light">This significantly reduces the complexity and resources required to manage solutions at the individual component level.</p>
                 <small class="text-secondary">
                     
                     Microsoft Azure
@@ -283,11 +149,23 @@
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Docker" data-date="2026-12-08">
-                <a href="https://www.docker.com/blog/docker-sandboxes-aider/" target="_blank" class="fw-bold text-decoration-none">
-                    [Docker] How to Use Docker Sandboxes with Aider
+            <li class="list-group-item mb-2" data-source="Microsoft Azure" data-date="2026-12-09">
+                <a href="https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/" target="_blank" class="fw-bold text-decoration-none">
+                    [Microsoft Azure] Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era
                 </a>
-                <p class="mb-1 small text-light">io/sbx/shell-credentials:latest shell ~/sbx-demo/aws-kubectl-docker The workspace is a fresh clone of heyvaldemar/aws-kubectl-docker, a public repository I maintain. Docker’s credentials page explains the split: each service a kit uses “declares apiKey, oauth, or both.</p>
+                <p class="mb-1 small text-light">Proven on critical customer workloads Our benchmarking for Cobalt 200 VMs showed significant performance increases for a wide variety of workloads. Cobalt 200 VMs are supported by popular Linux distributions, Azure Kubernetes Service (AKS), and multiple deployment and containerization frameworks.</p>
+                <small class="text-secondary">
+                    
+                    Microsoft Azure
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Docker" data-date="2026-12-09">
+                <a href="https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/" target="_blank" class="fw-bold text-decoration-none">
+                    [Docker] Docker and the move to post-quantum cryptography
+                </a>
+                <p class="mb-1 small text-light">Where we are today Connections to Docker Hub web application, Docker sign-in, Docker Hardened Images registry (dhi. For cloud sandboxes, the Docker Sandboxes cloud API and the hosted MCP gateway use hybrid key exchange.</p>
                 <small class="text-secondary">
                     
                     Docker
@@ -295,11 +173,11 @@
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Docker" data-date="2026-12-08">
-                <a href="https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/" target="_blank" class="fw-bold text-decoration-none">
-                    [Docker] Prove your AI agent guardrails work
+            <li class="list-group-item mb-2" data-source="Docker" data-date="2026-12-09">
+                <a href="https://www.docker.com/blog/announcing-docker-vmm-ga/" target="_blank" class="fw-bold text-decoration-none">
+                    [Docker] Announcing Docker VMM GA
                 </a>
-                <p class="mb-1 small text-light">In Docker Home, open AI Platform → Manage and turn on AI Governance: Figure 3. Docker also supports local JSONL audit files and Cloud delivery for hosted search, CSV export, and SIEM forwarding.</p>
+                <p class="mb-1 small text-light">Docker VMM has been in beta for several months while we hardened it and iterated on performance. What’s next We will continue working on real-world container performance and sharing updates as we go.</p>
                 <small class="text-secondary">
                     
                     Docker
@@ -307,11 +185,11 @@
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Red Hat" data-date="2026-12-08">
-                <a href="https://www.redhat.com/en/blog/full-inference-stack-observability-now-ga-red-hat-ai-36-monitor-llm-inference-latency-and-gpu-utilization-production" target="_blank" class="fw-bold text-decoration-none">
-                    [Red Hat] Full inference-stack observability now GA in Red Hat AI 3.6: monitor LLM inference, latency, and GPU utilization in production
+            <li class="list-group-item mb-2" data-source="Red Hat" data-date="2026-12-09">
+                <a href="https://www.redhat.com/en/blog/ai-gateway-36-laying-foundation-ai-native-gateway-capabilities" target="_blank" class="fw-bold text-decoration-none">
+                    [Red Hat] Red Hat AI 3.6: Laying the foundation for AI-native gateway capabilities
                 </a>
-                <p class="mb-1 small text-light">Platform teams end up manually hunting through disconnected logs, guessing at metrics, and piecing together a picture from multiple systems, often without the telemetry needed to isolate the issue. 6Observability capabilities have been available as Technology Preview in earlier.</p>
+                <p class="mb-1 small text-light">Traditional gateways were designed to route APIs, protect endpoints, and apply predictable controls to relatively compact requests. With the AI gateway, we are building more than just a new API with AI features added on.</p>
                 <small class="text-secondary">
                     
                     Red Hat
@@ -319,23 +197,59 @@
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Spotify Engineering" data-date="2026-12-08">
-                <a href="https://engineering.atspotify.com/2026/11/ai-product-management-at-spotify-a-view-from-three-angles/" target="_blank" class="fw-bold text-decoration-none">
-                    [Spotify Engineering] AI Product Management at Spotify: A View From Three Angles
+            <li class="list-group-item mb-2" data-source="GitLab" data-date="2026-12-09">
+                <a href="https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/" target="_blank" class="fw-bold text-decoration-none">
+                    [GitLab] GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing
                 </a>
-                <p class="mb-1 small text-light">Almost every article or podcast about product management and AI refers to "the AI PM" as one job. But what... The post AI Product Management at Spotify: A View From Three Angles appeared first on Spotify Engineering.</p>
+                <p class="mb-1 small text-light">For the first time, Gartner has named GitLab a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing. Download the 2026 Gartner Magic Quadrant™ for Application Security Testing report.</p>
                 <small class="text-secondary">
                     
-                    Spotify Engineering
+                    GitLab
                     
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Engineering at Meta" data-date="2026-12-08">
-                <a href="https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/" target="_blank" class="fw-bold text-decoration-none">
-                    [Engineering at Meta] How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models
+            <li class="list-group-item mb-2" data-source="GitLab" data-date="2026-12-09">
+                <a href="https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/" target="_blank" class="fw-bold text-decoration-none">
+                    [GitLab] How to verify your GitLab Duo Agent Platform sandbox rules
                 </a>
-                <p class="mb-1 small text-light">At the same time, speed matters because ML techniques have a shelf life. Adoption: At this stage, we continue to evaluate correctness with the same predictive performance and guardrail metrics as before.</p>
+                <p class="mb-1 small text-light">11-slim Without the image key, the flow uses the default GitLab Duo Agent Platform image. Use an executor that supports Docker images (docker, docker-autoscaler, or kubernetes).</p>
+                <small class="text-secondary">
+                    
+                    GitLab
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Sentry" data-date="2026-12-09">
+                <a href="https://blog.sentry.io/godot-performance-metrics-xo/" target="_blank" class="fw-bold text-decoration-none">
+                    [Sentry] Sentry Metrics and Xo for debugging performance issues in Godot
+                </a>
+                <p class="mb-1 small text-light">In game development, performance-related issues can be fairly hard to debug, and games made with Godot Engine are no different. We thought about how best to use this new feature for gamedev needs, and performance came up immediately.</p>
+                <small class="text-secondary">
+                    
+                    Sentry
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Snyk" data-date="2026-12-09">
+                <a href="https://snyk.io/blog/180-run-security-benchmark-cursor/" target="_blank" class="fw-bold text-decoration-none">
+                    [Snyk] Snyk builds a 180-run security benchmark with Cursor
+                </a>
+                <p class="mb-1 small text-light">Snyk used Cursor to build VulnBench 2.0, a public security benchmark covering 108 attacker-reachable vulnerabilities across 20 applications. The team completed 180 runs across nine configurations.</p>
+                <small class="text-secondary">
+                    
+                    Snyk
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Engineering at Meta" data-date="2026-12-09">
+                <a href="https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/" target="_blank" class="fw-bold text-decoration-none">
+                    [Engineering at Meta] Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling
+                </a>
+                <p class="mb-1 small text-light">This model scaling helps people discover businesses they care about and advertisers reach the right customers. Because both applications share infrastructure, improvements made for one can benefit the other.</p>
                 <small class="text-secondary">
                     
                     Engineering at Meta
@@ -343,11 +257,23 @@
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Kubernetes" data-date="2026-12-08">
-                <a href="https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/" target="_blank" class="fw-bold text-decoration-none">
-                    [Kubernetes] From Working Group to SIG Architecture: spotlight on AI Conformance
+            <li class="list-group-item mb-2" data-source="HashiCorp" data-date="2026-12-09">
+                <a href="https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access" target="_blank" class="fw-bold text-decoration-none">
+                    [HashiCorp] Boundary 1.2 secures and enforces guardrails for AI agent access
                 </a>
-                <p class="mb-1 small text-light">It signals that the community now sees AI infrastructure requirements, things like accelerator scheduling, high-performance networking, workload-aware orchestration, and low-latency inference, as important enough to standardize at the ecosystem level.</p>
+                <p class="mb-1 small text-light">This is only the first step and will set the foundation to more advance security controls in subsequent releases. This determines what applications, hosts, services, and resources Boundary will permit or deny the agent to access.</p>
+                <small class="text-secondary">
+                    
+                    HashiCorp
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Kubernetes" data-date="2026-12-09">
+                <a href="https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/" target="_blank" class="fw-bold text-decoration-none">
+                    [Kubernetes] Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers
+                </a>
+                <p class="mb-1 small text-light">21 or later, with the alpha APIs installed and the CapacityBufferACC feature gate enabled, and Karpenter v1. If you try the feature, feedback is very welcome, whether it works well for you or you run into problems.</p>
                 <small class="text-secondary">
                     
                     Kubernetes
@@ -355,47 +281,47 @@
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Slack Engineering" data-date="2026-12-08">
-                <a href="https://slack.engineering/slack-ai-the-path-to-multi-cloud/" target="_blank" class="fw-bold text-decoration-none">
-                    [Slack Engineering] Slack AI: The Path to Multi-Cloud
+            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-09">
+                <a href="https://blog.cloudflare.com/freedom-on-the-net/" target="_blank" class="fw-bold text-decoration-none">
+                    [Cloudflare] Why Cloudflare supports Freedom House's Freedom on the Net
                 </a>
-                <p class="mb-1 small text-light">Over three years, we evolved from basic infrastructure to orchestrating a sophisticated multi-cloud architecture. The Attribution Challenge: Accurately tracking the cost per feature internally becomes significantly harder when workloads are shifting dynamically between clouds.</p>
+                <p class="mb-1 small text-light">Before expanding into a new country, for example, companies need to understand far more than real estate and employment laws. Freedom on the Net helps us track these issues and connect with civil society groups already leading those efforts.</p>
                 <small class="text-secondary">
                     
-                    Slack Engineering
+                    Cloudflare
                     
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Slack Engineering" data-date="2026-12-08">
-                <a href="https://slack.engineering/from-ssh-to-rest-a-security-driven-modernization-of-slacks-emr-data-pipelines/" target="_blank" class="fw-bold text-decoration-none">
-                    [Slack Engineering] From SSH to REST: A Security-Driven Modernization of Slack’s EMR Data Pipelines
+            <li class="list-group-item mb-2" data-source="Dropbox Tech" data-date="2026-12-09">
+                <a href="https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native" target="_blank" class="fw-bold text-decoration-none">
+                    [Dropbox Tech] Evolving our calendar assistant Reclaim to be AI-native without starting over
                 </a>
-                <p class="mb-1 small text-light">The Real Cost of SSH Potential security risks included: Direct SSH access to compute clusters increases the potential attack surface Key distribution and rotation across orchestration workers adds operational overhead Achieving fine-grained audit granularity typically requires correlating logs ac...</p>
+                <p class="mb-1 small text-light">As AI assistants and natural-language interfaces became more capable, they opened up a new way for people to use Reclaim. The result was an agent platform designed to work within Reclaim’s existing architecture.</p>
                 <small class="text-secondary">
                     
-                    Slack Engineering
+                    Dropbox Tech
                     
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Lyft Engineering" data-date="2026-12-08">
-                <a href="https://eng.lyft.com/rerouting-the-stream-how-lyft-moved-to-the-apache-flink-operator-36f20246d250?source=rss----25cd379abb8---4" target="_blank" class="fw-bold text-decoration-none">
-                    [Lyft Engineering] Rerouting the Stream: How Lyft Moved to the Apache Flink Kubernetes Operator
+            <li class="list-group-item mb-2" data-source="Dropbox Tech" data-date="2026-12-09">
+                <a href="https://dropbox.tech/culture/learnings-from-deploying-ai-at-company-scale" target="_blank" class="fw-bold text-decoration-none">
+                    [Dropbox Tech] Dropbox CTO Ali Dasdan on moving from AI adoption to transformation
                 </a>
-                <p class="mb-1 small text-light">Security patches lagged, modern Kubernetes features stayed out of reach, and every quarter we waited made the eventual escape messier. The translation from FlinkApplication to FlinkDeployment happens within our deploy API.</p>
+                <p class="mb-1 small text-light">Problem solving, communication, and leadership become critical to turning AI-enabled output into real value. Or you’re generating significantly more code, which puts additional stress on the tools and infrastructure that support development.</p>
                 <small class="text-secondary">
                     
-                    Lyft Engineering
+                    Dropbox Tech
                     
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Pulumi" data-date="2026-12-08">
-                <a href="https://www.pulumi.com/blog/infrastructure-posture-report/" target="_blank" class="fw-bold text-decoration-none">
-                    [Pulumi] New Pulumi infrastructure posture report
+            <li class="list-group-item mb-2" data-source="Pulumi" data-date="2026-12-09">
+                <a href="https://www.pulumi.com/blog/fips-images-ga/" target="_blank" class="fw-bold text-decoration-none">
+                    [Pulumi] How FIPS led to leaner container images for everyone
                 </a>
-                <p class="mb-1 small text-light">Once a month, Pulumi Cloud scans the latest state of every stack in your organization against the Pulumi Best Practices policy packs for AWS, Azure, and Google Cloud. The scan is read-only: it changes nothing in your infrastructure or your stacks, and it uses no new credentials.</p>
+                <p class="mb-1 small text-light">The FIPS images for self-hosted Pulumi Cloud cover three pieces: the API service, the console (the web app), and a small tool that applies database migrations. The container health checks, API integration tests, and local dependency checks now use the same probe.</p>
                 <small class="text-secondary">
                     
                     Pulumi
@@ -403,14 +329,86 @@
                 </small>
             </li>
             
-            <li class="list-group-item mb-2" data-source="Microsoft Azure" data-date="2026-12-08">
-                <a href="https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/" target="_blank" class="fw-bold text-decoration-none">
-                    [Microsoft Azure] Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations
+            <li class="list-group-item mb-2" data-source="Pulumi" data-date="2026-12-09">
+                <a href="https://www.pulumi.com/blog/pulumi-cloud-rbac-least-privilege-by-default/" target="_blank" class="fw-bold text-decoration-none">
+                    [Pulumi] Least privilege by default: what's new in Pulumi Cloud RBAC
                 </a>
-                <p class="mb-1 small text-light">And because Azure Catalyst is built for Azure, it optimizes performance, security, and economics along the way.</p>
+                <p class="mb-1 small text-light">Service principals: an identity for automation A service principal is an identity for work that isn’t done by a person. Give each stack that uses Pulumi Deployments a service principal or a team with access to what that stack needs.</p>
                 <small class="text-secondary">
                     
-                    Microsoft Azure
+                    Pulumi
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Docker" data-date="2026-12-09">
+                <a href="https://www.docker.com/blog/ito-ai-is-joining-docker/" target="_blank" class="fw-bold text-decoration-none">
+                    [Docker] Ito.ai is Joining Docker
+                </a>
+                <p class="mb-1 small text-light">Docker was built on developers and will continue to invest in developers and their agents. One of the other things that stands about Docker is how committed the company has always been and still is today to taking an ecosystem approach to solving developer challenges.</p>
+                <small class="text-secondary">
+                    
+                    Docker
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Engineering at Meta" data-date="2026-12-09">
+                <a href="https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/" target="_blank" class="fw-bold text-decoration-none">
+                    [Engineering at Meta] Battery Life Engineering for AI Glasses
+                </a>
+                <p class="mb-1 small text-light">Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. Send us feedback on Instagram, Threads, or X.</p>
+                <small class="text-secondary">
+                    
+                    Engineering at Meta
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-09">
+                <a href="https://blog.cloudflare.com/new-security-audit-skill/" target="_blank" class="fw-bold text-decoration-none">
+                    [Cloudflare] Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed
+                </a>
+                <p class="mb-1 small text-light">Try itThe new skill is in the same place, cloudflare/security-audit-skill, and it works in OpenCode, Claude Code, Codex, and oh-my-pi. Each audit gets its own Cloudflare Container, with the code read-only and the network locked down.</p>
+                <small class="text-secondary">
+                    
+                    Cloudflare
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-09">
+                <a href="https://blog.cloudflare.com/consent-aware-rum-zaraz/" target="_blank" class="fw-bold text-decoration-none">
+                    [Cloudflare] Bringing consent-aware real user monitoring to Cloudflare Zaraz
+                </a>
+                <p class="mb-1 small text-light">Real User Monitoring (RUM) tools such as Cloudflare RUM answer that question with performance measurements taken from real visits. In Zaraz History, turn on Preview & Publish Workflow, then add Cloudflare Real User Monitoring from the tool catalog.</p>
+                <small class="text-secondary">
+                    
+                    Cloudflare
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Pulumi" data-date="2026-12-09">
+                <a href="https://www.pulumi.com/blog/trigger-pulumi-agents-from-infrastructure-events/" target="_blank" class="fw-bold text-decoration-none">
+                    [Pulumi] Trigger Pulumi Agents from Infrastructure Events
+                </a>
+                <p class="mb-1 small text-light">For events in Pulumi Cloud, that choice can be as specific as a failed update on a single stack. Here, agentRoleId is a configuration key that holds the ID of an existing Pulumi Cloud role with stack:read on checkout/prod.</p>
+                <small class="text-secondary">
+                    
+                    Pulumi
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="HashiCorp" data-date="2026-12-09">
+                <a href="https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat" target="_blank" class="fw-bold text-decoration-none">
+                    [HashiCorp] Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations
+                </a>
+                <p class="mb-1 small text-light">Extending infrastructure orchestration with Terraform Stacks Terraform Stacks, introduced in Terraform Enterprise 2. This provides additional visibility when scaling deployments or performing infrastructure updates, reducing the risk of interrupting active Terraform runs.</p>
+                <small class="text-secondary">
+                    
+                    HashiCorp
                     
                 </small>
             </li>

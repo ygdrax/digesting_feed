@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>DevOps Digest - December 12, 2026</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        a {
+            color: #58a6ff;
+        }
+
+        a:hover {
+            color: #1f6feb;
+        }
+
+        .list-group-item {
+            background-color: #1e1e1e;
+            border-color: #2a2a2a;
+        }
+
+        .form-select {
+            background-color: #1e1e1e;
+            color: #e0e0e0;
+            border-color: #444;
+        }
+
+        .form-select option {
+            background-color: #1e1e1e;
+        }
+
+        .title {
+            color: #58a6ff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-5">
+        <h1 class="mb-4 text-center title">
+            
+                📊 Daily DevOps Digest - December 12, 2026
+            
+        </h1>
+        <p class="text-center text-muted">
+            
+                Top 25 articles selected for December 12, 2026
+            
+        </p>
+        
+        <!-- Navigation -->
+        <div class="mb-3 text-center">
+            
+            <a href="../index.html" class="btn btn-primary btn-sm me-2">📊 Current Digest</a>
+            <a href="../archives.html" class="btn btn-outline-secondary btn-sm me-2">📚 Browse Archives</a>
+            <a href="../history_report.html" class="btn btn-outline-secondary btn-sm">📊 Historical Report</a>
+            
+        </div>
+
+        
+        <!-- Date Filter with Enhanced Navigation (only for archive pages) -->
+        <div class="mb-3 text-center">
+            <label for="dateFilter" class="form-label me-2">Filter by date:</label>
+            <select id="dateFilter" class="form-select w-auto d-inline-block me-2">
+                <option value="all">All Dates (25 articles)</option>
+                
+                <option value="2026-12-12">2026-12-12 (25 articles)</option>
+                
+            </select>
+            <button id="prevDate" class="btn btn-outline-secondary btn-sm me-1" title="Previous Date">←</button>
+            <button id="nextDate" class="btn btn-outline-secondary btn-sm me-2" title="Next Date">→</button>
+            <button id="todayBtn" class="btn btn-outline-primary btn-sm" title="Today's Articles">Today</button>
+        </div>
+        
+
+        <!-- Quick Stats -->
+        <div class="mb-3 text-center">
+            <small class="text-muted">
+                <span id="statsText">
+                    
+                    Showing 25 total articles from 
+                    10 sources
+                    
+                    
+                </span>
+            </small>
+        </div>
+
+        <!-- Source Filter -->
+        <div class="mb-4 text-center">
+            <label for="sourceFilter" class="form-label me-2">Filter by source:</label>
+            <select id="sourceFilter" class="form-select w-auto d-inline-block">
+                <option value="all">All Sources</option>
+                
+                <option value="Cloudflare">Cloudflare</option>
+                
+                <option value="CNCF">CNCF</option>
+                
+                <option value="Docker">Docker</option>
+                
+                <option value="Dropbox Tech">Dropbox Tech</option>
+                
+                <option value="Engineering at Meta">Engineering at Meta</option>
+                
+                <option value="HashiCorp">HashiCorp</option>
+                
+                <option value="Kubernetes">Kubernetes</option>
+                
+                <option value="Microsoft Azure">Microsoft Azure</option>
+                
+                <option value="Netflix">Netflix</option>
+                
+                <option value="Slack Engineering">Slack Engineering</option>
+                
+            </select>
+        </div>
+
+        <ul class="list-group" id="articleList">
+            
+            <li class="list-group-item mb-2" data-source="HashiCorp" data-date="2026-12-12">
+                <a href="https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat" target="_blank" class="fw-bold text-decoration-none">
+                    [HashiCorp] Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations
+                </a>
+                <p class="mb-1 small text-light">Extending infrastructure orchestration with Terraform Stacks Terraform Stacks, introduced in Terraform Enterprise 2. This provides additional visibility when scaling deployments or performing infrastructure updates, reducing the risk of interrupting active Terraform runs.</p>
+                <small class="text-secondary">
+                    
+                    HashiCorp | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-12">
+                <a href="https://blog.cloudflare.com/pq-your-domain/" target="_blank" class="fw-bold text-decoration-none">
+                    [Cloudflare] Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography
+                </a>
+                <p class="mb-1 small text-light">However, these P-384 elliptic curves have longer key lengths, which provides an additional security margin until post-quantum CAs are ready to be trusted by the browsers. Watch the Cloudflare Changelog for a release of this feature before the end of December.</p>
+                <small class="text-secondary">
+                    
+                    Cloudflare | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Docker" data-date="2026-12-12">
+                <a href="https://www.docker.com/blog/ito-ai-is-joining-docker/" target="_blank" class="fw-bold text-decoration-none">
+                    [Docker] Ito.ai is Joining Docker
+                </a>
+                <p class="mb-1 small text-light">Docker was built on developers and will continue to invest in developers and their agents. One of the other things that stands about Docker is how committed the company has always been and still is today to taking an ecosystem approach to solving developer challenges.</p>
+                <small class="text-secondary">
+                    
+                    Docker | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Engineering at Meta" data-date="2026-12-12">
+                <a href="https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/" target="_blank" class="fw-bold text-decoration-none">
+                    [Engineering at Meta] Battery Life Engineering for AI Glasses
+                </a>
+                <p class="mb-1 small text-light">Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. Send us feedback on Instagram, Threads, or X.</p>
+                <small class="text-secondary">
+                    
+                    Engineering at Meta | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="HashiCorp" data-date="2026-12-12">
+                <a href="https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access" target="_blank" class="fw-bold text-decoration-none">
+                    [HashiCorp] Boundary 1.2 secures and enforces guardrails for AI agent access
+                </a>
+                <p class="mb-1 small text-light">This is only the first step and will set the foundation to more advance security controls in subsequent releases. This determines what applications, hosts, services, and resources Boundary will permit or deny the agent to access.</p>
+                <small class="text-secondary">
+                    
+                    HashiCorp | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Kubernetes" data-date="2026-12-12">
+                <a href="https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/" target="_blank" class="fw-bold text-decoration-none">
+                    [Kubernetes] Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers
+                </a>
+                <p class="mb-1 small text-light">21 or later, with the alpha APIs installed and the CapacityBufferACC feature gate enabled, and Karpenter v1. If you try the feature, feedback is very welcome, whether it works well for you or you run into problems.</p>
+                <small class="text-secondary">
+                    
+                    Kubernetes | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Kubernetes" data-date="2026-12-12">
+                <a href="https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/" target="_blank" class="fw-bold text-decoration-none">
+                    [Kubernetes] Kubernetes v1.38 Sneak Peek
+                </a>
+                <p class="mb-1 small text-light">New features and deprecations are also announced in the Kubernetes release notes. You can see the announcements of changes in the release notes for: Kubernetes v1.</p>
+                <small class="text-secondary">
+                    
+                    Kubernetes | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Kubernetes" data-date="2026-12-12">
+                <a href="https://kubernetes.io/blog/2026/11/16/ipvs-removal/" target="_blank" class="fw-bold text-decoration-none">
+                    [Kubernetes] Scheduling the removal of the kube-proxy IPVS backend
+                </a>
+                <p class="mb-1 small text-light">The control-plane problem was solved by not rewriting the entire ruleset on every update. (The kernel IPVS API doesn’t have a way of doing batch updates anyway, so this was essentially forced.</p>
+                <small class="text-secondary">
+                    
+                    Kubernetes | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="CNCF" data-date="2026-12-12">
+                <a href="https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/" target="_blank" class="fw-bold text-decoration-none">
+                    [CNCF] How to trace multi-stage AI agent workflows with OpenTelemetry
+                </a>
+                <p class="mb-1 small text-light">The retry and failure paths are repeatable without external services. The tests and console demo run without Docker; Docker with Compose is needed for the Jaeger section.</p>
+                <small class="text-secondary">
+                    
+                    CNCF | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="CNCF" data-date="2026-12-12">
+                <a href="https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/" target="_blank" class="fw-bold text-decoration-none">
+                    [CNCF] CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule
+                </a>
+                <p class="mb-1 small text-light">The 13 tracks cover autonomous AI systems, model serving infrastructure, platform engineering, and security. The Cloud Native Computing Foundation (CNCF) hosts critical components of the global technology infrastructure, including Kubernetes, Prometheus, and Envoy.</p>
+                <small class="text-secondary">
+                    
+                    CNCF | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-12">
+                <a href="https://blog.cloudflare.com/open-sourcing-infire/" target="_blank" class="fw-bold text-decoration-none">
+                    [Cloudflare] Open-sourcing Infire: Lessons from building an inference engine in Rust
+                </a>
+                <p class="mb-1 small text-light">Last year, we introduced Infire, Cloudflare’s high-performance inference engine. 1:1234/v1/chat/completionsInfire is written in Rust, Cloudflare’s go-to language for high-performance and memory-safe applications.</p>
+                <small class="text-secondary">
+                    
+                    Cloudflare | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-12">
+                <a href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/" target="_blank" class="fw-bold text-decoration-none">
+                    [Cloudflare] What we learned from scaling Git to 40 million repos in 3 months
+                </a>
+                <p class="mb-1 small text-light">At Cloudflare, we have seen our customers take a different approach to scaling, using Artifacts. Artifacts is now Generally Available (GA) to all Cloudflare customers, including those on the free tier.</p>
+                <small class="text-secondary">
+                    
+                    Cloudflare | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-12">
+                <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/" target="_blank" class="fw-bold text-decoration-none">
+                    [Cloudflare] Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
+                </a>
+                <p class="mb-1 small text-light">1 would require fundamental changes to our service that are both unworkable and deeply problematic. But every new lawsuit asks a court that is unfamiliar with the underlying technology and considerations to decide the issue anew.</p>
+                <small class="text-secondary">
+                    
+                    Cloudflare | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Slack Engineering" data-date="2026-12-12">
+                <a href="https://slack.engineering/shipyard-how-we-built-slacks-next-generation-ec2-platform/" target="_blank" class="fw-bold text-decoration-none">
+                    [Slack Engineering] Shipyard: How We Built Slack’s Next-Generation EC2 Platform
+                </a>
+                <p class="mb-1 small text-light">This flexibility allows teams to optimize for cost, performance, or compatibility without needing separate platform implementations. When foundational components need to change—such as a security patch, monitoring update, or networking improvement—a new slack-zero image is produced.</p>
+                <small class="text-secondary">
+                    
+                    Slack Engineering | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Dropbox Tech" data-date="2026-12-12">
+                <a href="https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi" target="_blank" class="fw-bold text-decoration-none">
+                    [Dropbox Tech] How Nova helps Dropbox connect AI token spend to measurable engineering ROI
+                </a>
+                <p class="mb-1 small text-light">That’s where Nova, our internal platform for running AI agents, comes in. And because Nova runs on our internal infrastructure rather than relying on a single external provider, we avoid third-party orchestration overhead and maintain supplier independence.</p>
+                <small class="text-secondary">
+                    
+                    Dropbox Tech | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Dropbox Tech" data-date="2026-12-12">
+                <a href="https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience" target="_blank" class="fw-bold text-decoration-none">
+                    [Dropbox Tech] How AI-assisted development helped us build the new Dropbox experience
+                </a>
+                <p class="mb-1 small text-light">A web feature could depend on services that desktop didn’t provide in the same way. Next, we needed a way to keep improving both applications without rebuilding the same features twice.</p>
+                <small class="text-secondary">
+                    
+                    Dropbox Tech | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Dropbox Tech" data-date="2026-12-12">
+                <a href="https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native" target="_blank" class="fw-bold text-decoration-none">
+                    [Dropbox Tech] Evolving our calendar assistant Reclaim to be AI-native without starting over
+                </a>
+                <p class="mb-1 small text-light">As AI assistants and natural-language interfaces became more capable, they opened up a new way for people to use Reclaim. The result was an agent platform designed to work within Reclaim’s existing architecture.</p>
+                <small class="text-secondary">
+                    
+                    Dropbox Tech | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Dropbox Tech" data-date="2026-12-12">
+                <a href="https://dropbox.tech/culture/learnings-from-deploying-ai-at-company-scale" target="_blank" class="fw-bold text-decoration-none">
+                    [Dropbox Tech] Dropbox CTO Ali Dasdan on moving from AI adoption to transformation
+                </a>
+                <p class="mb-1 small text-light">Problem solving, communication, and leadership become critical to turning AI-enabled output into real value. Or you’re generating significantly more code, which puts additional stress on the tools and infrastructure that support development.</p>
+                <small class="text-secondary">
+                    
+                    Dropbox Tech | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Netflix" data-date="2026-12-12">
+                <a href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss-c3aeaf49d8a4------2" target="_blank" class="fw-bold text-decoration-none">
+                    [Netflix] Inference in Netflix’s Model Serving: From Classical ML to LLMs
+                </a>
+                <p class="mb-1 small text-light">The first post covered the platform’s API abstraction and traffic routing. New ChallengesOn the flip side, the split also created a second system with its own control plane and API.</p>
+                <small class="text-secondary">
+                    
+                    Netflix | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Netflix" data-date="2026-12-12">
+                <a href="https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss-c3aeaf49d8a4------2" target="_blank" class="fw-bold text-decoration-none">
+                    [Netflix] To Catch an Uplift: Measuring the Impact of Ads on Netflix
+                </a>
+                <p class="mb-1 small text-light">Suppose you own an experimentation platform, and you want to determine the effectiveness of a new focal ad campaign. Netflix’s identity resolution then matches them to Netflix profiles using the identifiers the advertiser provides.</p>
+                <small class="text-secondary">
+                    
+                    Netflix | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Netflix" data-date="2026-12-12">
+                <a href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss-c3aeaf49d8a4------2" target="_blank" class="fw-bold text-decoration-none">
+                    [Netflix] How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet
+                </a>
+                <p class="mb-1 small text-light">It allows for integrating lower fidelity media entering a production ACES pipeline. It is essentially a video restoration and upscaling model that addresses shortcomings of off-the-shelf models.</p>
+                <small class="text-secondary">
+                    
+                    Netflix | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Microsoft Azure" data-date="2026-12-12">
+                <a href="https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/" target="_blank" class="fw-bold text-decoration-none">
+                    [Microsoft Azure] Microsoft and Oracle bring agentic AI into flow of enterprise work
+                </a>
+                <p class="mb-1 small text-light">This significantly reduces the complexity and resources required to manage solutions at the individual component level.</p>
+                <small class="text-secondary">
+                    
+                    Microsoft Azure | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Docker" data-date="2026-12-12">
+                <a href="https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/" target="_blank" class="fw-bold text-decoration-none">
+                    [Docker] How to use Docker Sandboxes with Zed and Claude Code
+                </a>
+                <p class="mb-1 small text-light">Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. The ACP kit starts with a deny-all network policy that allows only a few hosts, mostly Anthropic and Claude services.</p>
+                <small class="text-secondary">
+                    
+                    Docker | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Docker" data-date="2026-12-12">
+                <a href="https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/" target="_blank" class="fw-bold text-decoration-none">
+                    [Docker] Docker and the move to post-quantum cryptography
+                </a>
+                <p class="mb-1 small text-light">Where we are today Connections to Docker Hub web application, Docker sign-in, Docker Hardened Images registry (dhi. For cloud sandboxes, the Docker Sandboxes cloud API and the hosted MCP gateway use hybrid key exchange.</p>
+                <small class="text-secondary">
+                    
+                    Docker | 2026-12-12
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Docker" data-date="2026-12-12">
+                <a href="https://www.docker.com/blog/announcing-docker-vmm-ga/" target="_blank" class="fw-bold text-decoration-none">
+                    [Docker] Announcing Docker VMM GA
+                </a>
+                <p class="mb-1 small text-light">Docker VMM has been in beta for several months while we hardened it and iterated on performance. What’s next We will continue working on real-world container performance and sharing updates as we go.</p>
+                <small class="text-secondary">
+                    
+                    Docker | 2026-12-12
+                    
+                </small>
+            </li>
+            
+        </ul>
+
+        <footer class="mt-5 text-center text-muted">
+            <small>Generated by <strong>digesting_feed</strong>.</small>
+        </footer>
+    </div>
+
+    <script>
+        const sourceFilter = document.getElementById('sourceFilter');
+        const dateFilter = document.getElementById('dateFilter');
+        const prevDateBtn = document.getElementById('prevDate');
+        const nextDateBtn = document.getElementById('nextDate');
+        const todayBtn = document.getElementById('todayBtn');
+        const statsText = document.getElementById('statsText');
+        const articleListItems = document.querySelectorAll('#articleList li');
+
+        // Get all unique dates from the filter options
+        const availableDates = Array.from(dateFilter.options)
+            .slice(1) // Skip "All Dates" option
+            .map(option => option.value)
+            .sort((a, b) => new Date(b) - new Date(a)); // Most recent first
+
+        function updateStats() {
+            const sourceValue = sourceFilter.value.toLowerCase();
+            const dateValue = dateFilter.value;
+            
+            let visibleCount = 0;
+            let sourcesSet = new Set();
+            let datesSet = new Set();
+            
+            articleListItems.forEach(li => {
+                const matchesSource = sourceValue === 'all' || li.dataset.source.toLowerCase() === sourceValue;
+                const matchesDate = dateValue === 'all' || li.dataset.date === dateValue;
+                
+                if (matchesSource && matchesDate) {
+                    visibleCount++;
+                    sourcesSet.add(li.dataset.source);
+                    datesSet.add(li.dataset.date);
+                }
+            });
+            
+            let statsMessage = `Showing ${visibleCount} articles from ${sourcesSet.size} sources`;
+            if (datesSet.size > 1) {
+                statsMessage += ` across ${datesSet.size} days`;
+            } else if (datesSet.size === 1) {
+                statsMessage += ` for ${Array.from(datesSet)[0]}`;
+            }
+            
+            statsText.textContent = statsMessage;
+        }
+
+        function filterArticles() {
+            const sourceValue = sourceFilter.value.toLowerCase();
+            const dateValue = dateFilter.value;
+
+            articleListItems.forEach(li => {
+                const matchesSource = sourceValue === 'all' || li.dataset.source.toLowerCase() === sourceValue;
+                const matchesDate = dateValue === 'all' || li.dataset.date === dateValue;
+
+                if (matchesSource && matchesDate) {
+                    li.style.display = '';
+                } else {
+                    li.style.display = 'none';
+                }
+            });
+            
+            updateStats();
+            updateNavigationButtons();
+        }
+
+        function updateNavigationButtons() {
+            const currentDate = dateFilter.value;
+            const currentIndex = availableDates.indexOf(currentDate);
+            
+            // Update button states
+            prevDateBtn.disabled = currentDate === 'all' || currentIndex === 0;
+            nextDateBtn.disabled = currentDate === 'all' || currentIndex === availableDates.length - 1;
+            
+            // Check if today's date exists
+            const today = new Date().toISOString().split('T')[0];
+            todayBtn.disabled = !availableDates.includes(today);
+            
+            if (currentDate !== 'all' && availableDates.includes(today) && currentDate === today) {
+                todayBtn.textContent = 'Today ✓';
+            } else {
+                todayBtn.textContent = 'Today';
+            }
+        }
+
+        function navigateDate(direction) {
+            const currentDate = dateFilter.value;
+            if (currentDate === 'all') return;
+            
+            const currentIndex = availableDates.indexOf(currentDate);
+            let newIndex;
+            
+            if (direction === 'prev') {
+                newIndex = Math.max(0, currentIndex - 1);
+            } else {
+                newIndex = Math.min(availableDates.length - 1, currentIndex + 1);
+            }
+            
+            if (newIndex !== currentIndex) {
+                dateFilter.value = availableDates[newIndex];
+                filterArticles();
+            }
+        }
+
+        function goToToday() {
+            const today = new Date().toISOString().split('T')[0];
+            if (availableDates.includes(today)) {
+                dateFilter.value = today;
+                filterArticles();
+            }
+        }
+
+        // Event listeners
+        sourceFilter.addEventListener('change', filterArticles);
+        dateFilter.addEventListener('change', filterArticles);
+        prevDateBtn.addEventListener('click', () => navigateDate('prev'));
+        nextDateBtn.addEventListener('click', () => navigateDate('next'));
+        todayBtn.addEventListener('click', goToToday);
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.target.tagName.toLowerCase() === 'input' || e.target.tagName.toLowerCase() === 'textarea') {
+                return; // Don't interfere with form inputs
+            }
+            
+            if (e.key === 'ArrowLeft') {
+                e.preventDefault();
+                navigateDate('prev');
+            } else if (e.key === 'ArrowRight') {
+                e.preventDefault();
+                navigateDate('next');
+            } else if (e.key === 't' || e.key === 'T') {
+                e.preventDefault();
+                goToToday();
+            }
+        });
+
+        // Initialize
+        updateNavigationButtons();
+        updateStats();
+    </script>
+</body>
+
+</html>

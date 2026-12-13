@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>DevOps Digest - December 13, 2026</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        a {
+            color: #58a6ff;
+        }
+
+        a:hover {
+            color: #1f6feb;
+        }
+
+        .list-group-item {
+            background-color: #1e1e1e;
+            border-color: #2a2a2a;
+        }
+
+        .form-select {
+            background-color: #1e1e1e;
+            color: #e0e0e0;
+            border-color: #444;
+        }
+
+        .form-select option {
+            background-color: #1e1e1e;
+        }
+
+        .title {
+            color: #58a6ff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-5">
+        <h1 class="mb-4 text-center title">
+            
+                📊 Daily DevOps Digest - December 13, 2026
+            
+        </h1>
+        <p class="text-center text-muted">
+            
+                Top 25 articles selected for December 13, 2026
+            
+        </p>
+        
+        <!-- Navigation -->
+        <div class="mb-3 text-center">
+            
+            <a href="../index.html" class="btn btn-primary btn-sm me-2">📊 Current Digest</a>
+            <a href="../archives.html" class="btn btn-outline-secondary btn-sm me-2">📚 Browse Archives</a>
+            <a href="../history_report.html" class="btn btn-outline-secondary btn-sm">📊 Historical Report</a>
+            
+        </div>
+
+        
+        <!-- Date Filter with Enhanced Navigation (only for archive pages) -->
+        <div class="mb-3 text-center">
+            <label for="dateFilter" class="form-label me-2">Filter by date:</label>
+            <select id="dateFilter" class="form-select w-auto d-inline-block me-2">
+                <option value="all">All Dates (25 articles)</option>
+                
+                <option value="2026-12-13">2026-12-13 (25 articles)</option>
+                
+            </select>
+            <button id="prevDate" class="btn btn-outline-secondary btn-sm me-1" title="Previous Date">←</button>
+            <button id="nextDate" class="btn btn-outline-secondary btn-sm me-2" title="Next Date">→</button>
+            <button id="todayBtn" class="btn btn-outline-primary btn-sm" title="Today's Articles">Today</button>
+        </div>
+        
+
+        <!-- Quick Stats -->
+        <div class="mb-3 text-center">
+            <small class="text-muted">
+                <span id="statsText">
+                    
+                    Showing 25 total articles from 
+                    9 sources
+                    
+                    
+                </span>
+            </small>
+        </div>
+
+        <!-- Source Filter -->
+        <div class="mb-4 text-center">
+            <label for="sourceFilter" class="form-label me-2">Filter by source:</label>
+            <select id="sourceFilter" class="form-select w-auto d-inline-block">
+                <option value="all">All Sources</option>
+                
+                <option value="Amazon AWS">Amazon AWS</option>
+                
+                <option value="Engineering at Meta">Engineering at Meta</option>
+                
+                <option value="GitLab">GitLab</option>
+                
+                <option value="Hacker News">Hacker News</option>
+                
+                <option value="HashiCorp">HashiCorp</option>
+                
+                <option value="Red Hat">Red Hat</option>
+                
+                <option value="Sentry">Sentry</option>
+                
+                <option value="Snyk">Snyk</option>
+                
+                <option value="Spotify Engineering">Spotify Engineering</option>
+                
+            </select>
+        </div>
+
+        <ul class="list-group" id="articleList">
+            
+            <li class="list-group-item mb-2" data-source="Red Hat" data-date="2026-12-13">
+                <a href="https://www.redhat.com/en/blog/multi-tier-remediation-orchestration-moving-trusted-fixes-production" target="_blank" class="fw-bold text-decoration-none">
+                    [Red Hat] Multi-tier remediation orchestration for moving trusted fixes to production
+                </a>
+                <p class="mb-1 small text-light">A vulnerability ticket or pull request is not a finished remediation.</p>
+                <small class="text-secondary">
+                    
+                    Red Hat | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Red Hat" data-date="2026-12-13">
+                <a href="https://www.redhat.com/en/blog/data-registry-red-hat-ai-36-efficient-data-discovery-humans-and-agents" target="_blank" class="fw-bold text-decoration-none">
+                    [Red Hat] Data registry in Red Hat AI 3.6: Efficient data discovery for humans and agents
+                </a>
+                <p class="mb-1 small text-light">Data registry is a new data artifact discovery layer for Red Hat AI. Users can register data artifacts they create and use along with structured metadata like purpose, schema, type, and maturity level.</p>
+                <small class="text-secondary">
+                    
+                    Red Hat | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Red Hat" data-date="2026-12-13">
+                <a href="https://www.redhat.com/en/blog/what-remediating-1000-novel-vulnerabilities-taught-us-about-era-ai-driven-threats" target="_blank" class="fw-bold text-decoration-none">
+                    [Red Hat] What remediating 1,000+ novel vulnerabilities taught us about the era of AI-driven threats
+                </a>
+                <p class="mb-1 small text-light">We validated something that system and Internet “plumbers” have suspected, if not outright known, for some time: The software running the world’s most critical workloads is both incredibly durable and quietly fragile.</p>
+                <small class="text-secondary">
+                    
+                    Red Hat | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="GitLab" data-date="2026-12-13">
+                <a href="https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/" target="_blank" class="fw-bold text-decoration-none">
+                    [GitLab] GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing
+                </a>
+                <p class="mb-1 small text-light">For the first time, Gartner has named GitLab a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing. Download the 2026 Gartner Magic Quadrant™ for Application Security Testing report.</p>
+                <small class="text-secondary">
+                    
+                    GitLab | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="GitLab" data-date="2026-12-13">
+                <a href="https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/" target="_blank" class="fw-bold text-decoration-none">
+                    [GitLab] How to verify your GitLab Duo Agent Platform sandbox rules
+                </a>
+                <p class="mb-1 small text-light">11-slim Without the image key, the flow uses the default GitLab Duo Agent Platform image. Use an executor that supports Docker images (docker, docker-autoscaler, or kubernetes).</p>
+                <small class="text-secondary">
+                    
+                    GitLab | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Sentry" data-date="2026-12-13">
+                <a href="https://blog.sentry.io/godot-performance-metrics-xo/" target="_blank" class="fw-bold text-decoration-none">
+                    [Sentry] Sentry Metrics and Xo for debugging performance issues in Godot
+                </a>
+                <p class="mb-1 small text-light">In game development, performance-related issues can be fairly hard to debug, and games made with Godot Engine are no different. We thought about how best to use this new feature for gamedev needs, and performance came up immediately.</p>
+                <small class="text-secondary">
+                    
+                    Sentry | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Sentry" data-date="2026-12-13">
+                <a href="https://blog.sentry.io/python-sdk-3/" target="_blank" class="fw-bold text-decoration-none">
+                    [Sentry] Prettier API, better PII controls: Python SDK 3.0 is available
+                </a>
+                <p class="mb-1 small text-light">Ever felt like the custom tracing API of the Sentry Python SDK was a little peculiar. The rest: AWS improvements, better support for chained exceptions, and more In 3.</p>
+                <small class="text-secondary">
+                    
+                    Sentry | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Snyk" data-date="2026-12-13">
+                <a href="https://snyk.io/blog/180-run-security-benchmark-cursor/" target="_blank" class="fw-bold text-decoration-none">
+                    [Snyk] Snyk builds a 180-run security benchmark with Cursor
+                </a>
+                <p class="mb-1 small text-light">Snyk used Cursor to build VulnBench 2.0, a public security benchmark covering 108 attacker-reachable vulnerabilities across 20 applications. The team completed 180 runs across nine configurations.</p>
+                <small class="text-secondary">
+                    
+                    Snyk | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Spotify Engineering" data-date="2026-12-13">
+                <a href="https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/" target="_blank" class="fw-bold text-decoration-none">
+                    [Spotify Engineering] September 29 Outage Incident Report: What we learnt
+                </a>
+                <p class="mb-1 small text-light">On September 29, Spotify experienced an outage that disrupted users’ access to the platform. This outage was... The post September 29 Outage Incident Report: What we learnt appeared first on Spotify Engineering.</p>
+                <small class="text-secondary">
+                    
+                    Spotify Engineering | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Spotify Engineering" data-date="2026-12-13">
+                <a href="https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/" target="_blank" class="fw-bold text-decoration-none">
+                    [Spotify Engineering] When Can You Ship on Offline Evals Alone?
+                </a>
+                <p class="mb-1 small text-light">TL;DR Teams building AI features want to skip slow A/B tests and decide from offline evals alone. This post... The post When Can You Ship on Offline Evals Alone? appeared first on Spotify Engineering.</p>
+                <small class="text-secondary">
+                    
+                    Spotify Engineering | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Spotify Engineering" data-date="2026-12-13">
+                <a href="https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm/" target="_blank" class="fw-bold text-decoration-none">
+                    [Spotify Engineering] Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM
+                </a>
+                <p class="mb-1 small text-light">At Spotify, every surface and interaction is personalized to you as a user: the content on the Home page, the... The post Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM appeared first on Spotify Engineering.</p>
+                <small class="text-secondary">
+                    
+                    Spotify Engineering | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Spotify Engineering" data-date="2026-12-13">
+                <a href="https://engineering.atspotify.com/2026/10/introducing-spotify-technology-proven-at-spotify-now-yours/" target="_blank" class="fw-bold text-decoration-none">
+                    [Spotify Engineering] Introducing: Spotify Technology. Proven at Spotify, now yours.
+                </a>
+                <p class="mb-1 small text-light">Introducing Spotify Technology. The post Introducing: Spotify Technology. Proven at Spotify, now yours. appeared first on Spotify Engineering.</p>
+                <small class="text-secondary">
+                    
+                    Spotify Engineering | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Engineering at Meta" data-date="2026-12-13">
+                <a href="https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/" target="_blank" class="fw-bold text-decoration-none">
+                    [Engineering at Meta] Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling
+                </a>
+                <p class="mb-1 small text-light">This model scaling helps people discover businesses they care about and advertisers reach the right customers. Because both applications share infrastructure, improvements made for one can benefit the other.</p>
+                <small class="text-secondary">
+                    
+                    Engineering at Meta | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Hacker News" data-date="2026-12-13">
+                <a href="https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/" target="_blank" class="fw-bold text-decoration-none">
+                    Kaiser nurses set to strike over AI
+                </a>
+                <p class="mb-1 small text-light">Article URL: https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/ Comments URL: https://news.ycombinator.com/item?id=50882583 Points: 7 # Comments: 2</p>
+                <small class="text-secondary">
+                    
+                    Hacker News | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Hacker News" data-date="2026-12-13">
+                <a href="https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519" target="_blank" class="fw-bold text-decoration-none">
+                    OpenDNS Service Unavailable to Users in Belgium
+                </a>
+                <p class="mb-1 small text-light">Article URL: https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519 Comments URL: https://news.ycombinator.com/item?id=50881179 Points: 12 # Comments: 3</p>
+                <small class="text-secondary">
+                    
+                    Hacker News | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Hacker News" data-date="2026-12-13">
+                <a href="https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036" target="_blank" class="fw-bold text-decoration-none">
+                    Bild AI (YC W25) Is a Founding Product Engineer
+                </a>
+                <p class="mb-1 small text-light">Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036 Comments URL: https://news.ycombinator.com/item?id=50881178 Points: 0 # Comments: 0</p>
+                <small class="text-secondary">
+                    
+                    Hacker News | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Hacker News" data-date="2026-12-13">
+                <a href="https://gravitylinux.org/blog/m4-release/" target="_blank" class="fw-bold text-decoration-none">
+                    Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
+                </a>
+                <p class="mb-1 small text-light">Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 249 # Comments: 108</p>
+                <small class="text-secondary">
+                    
+                    Hacker News | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Hacker News" data-date="2026-12-13">
+                <a href="https://www.sid.ai/research/llm-output-vs-human-text" target="_blank" class="fw-bold text-decoration-none">
+                    AI is writing the equivalent of the public internet every 15 days
+                </a>
+                <p class="mb-1 small text-light">Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 279 # Comments: 212</p>
+                <small class="text-secondary">
+                    
+                    Hacker News | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Amazon AWS" data-date="2026-12-13">
+                <a href="https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/" target="_blank" class="fw-bold text-decoration-none">
+                    [Amazon AWS] AWS helps agents do more with your data
+                </a>
+                <p class="mb-1 small text-light">New AWS innovations in databases, analytics, and business context help agents build and run applications at machine speed, query data quickly and economically, and understand how your business works. Amazon Athena powered by DuckDB, now in preview, is the first AWS analytics service built on DuckDB.</p>
+                <small class="text-secondary">
+                    
+                    Amazon AWS | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Amazon AWS" data-date="2026-12-13">
+                <a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/" target="_blank" class="fw-bold text-decoration-none">
+                    [Amazon AWS] AWS builds for more ambitious agents
+                </a>
+                <p class="mb-1 small text-light">New model, infrastructure, and governance capabilities help customers put agents to work at scale. CloudWatch Omni shows AI agents, applications, and infrastructure together in one AI-powered view, so teams can catch issues faster and see what each agent costs.</p>
+                <small class="text-secondary">
+                    
+                    Amazon AWS | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Amazon AWS" data-date="2026-12-13">
+                <a href="https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/" target="_blank" class="fw-bold text-decoration-none">
+                    [Amazon AWS] AWS builds new paths from idea to app for developers
+                </a>
+                <p class="mb-1 small text-light">Along the way, those initial building blocks grew to include more than 200 services. That’s our vision for the AWS we’re building, one where ease of use goes hand in hand with security and scalability.</p>
+                <small class="text-secondary">
+                    
+                    Amazon AWS | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Amazon AWS" data-date="2026-12-13">
+                <a href="https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/" target="_blank" class="fw-bold text-decoration-none">
+                    [Amazon AWS] AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)
+                </a>
+                <p class="mb-1 small text-light">A new AWS Local Zone in Bogotá brought AWS infrastructure closer to users in Colombia. Access to the API is controlled with IAM policies, and every call lands in AWS CloudTrail.</p>
+                <small class="text-secondary">
+                    
+                    Amazon AWS | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="HashiCorp" data-date="2026-12-13">
+                <a href="https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2" target="_blank" class="fw-bold text-decoration-none">
+                    [HashiCorp] Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1
+                </a>
+                <p class="mb-1 small text-light">1 adds hybrid post-quantum key exchange to both service mesh and agent TLS. Service calls carry customer records, payment details, access tokens, and internal API responses.</p>
+                <small class="text-secondary">
+                    
+                    HashiCorp | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="HashiCorp" data-date="2026-12-13">
+                <a href="https://www.hashicorp.com/blog/how-do-you-turn-on-post-quantum-tls-in-consul-21-part-2-a-step-by-step-guide" target="_blank" class="fw-bold text-decoration-none">
+                    [HashiCorp] How Do You Turn On Post-Quantum TLS in Consul 2.1? Part 2: A Step-by-Step Guide
+                </a>
+                <p class="mb-1 small text-light">Hybrid key exchange closes that gap on mesh and agent paths, including agent-to-tool and agent-to-model calls between mesh services. On Kubernetes: a Helm chart, controller, and Mesh CRD that expose ecdhCurves.</p>
+                <small class="text-secondary">
+                    
+                    HashiCorp | 2026-12-13
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="HashiCorp" data-date="2026-12-13">
+                <a href="https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages" target="_blank" class="fw-bold text-decoration-none">
+                    [HashiCorp] From cryptographic risk to crypto-agility in five stages
+                </a>
+                <p class="mb-1 small text-light">Keys, certificates, secrets, algorithms, and dependencies now span public clouds, private data centers, Kubernetes platforms, SaaS services, networks, code repositories, and legacy systems.</p>
+                <small class="text-secondary">
+                    
+                    HashiCorp | 2026-12-13
+                    
+                </small>
+            </li>
+            
+        </ul>
+
+        <footer class="mt-5 text-center text-muted">
+            <small>Generated by <strong>digesting_feed</strong>.</small>
+        </footer>
+    </div>
+
+    <script>
+        const sourceFilter = document.getElementById('sourceFilter');
+        const dateFilter = document.getElementById('dateFilter');
+        const prevDateBtn = document.getElementById('prevDate');
+        const nextDateBtn = document.getElementById('nextDate');
+        const todayBtn = document.getElementById('todayBtn');
+        const statsText = document.getElementById('statsText');
+        const articleListItems = document.querySelectorAll('#articleList li');
+
+        // Get all unique dates from the filter options
+        const availableDates = Array.from(dateFilter.options)
+            .slice(1) // Skip "All Dates" option
+            .map(option => option.value)
+            .sort((a, b) => new Date(b) - new Date(a)); // Most recent first
+
+        function updateStats() {
+            const sourceValue = sourceFilter.value.toLowerCase();
+            const dateValue = dateFilter.value;
+            
+            let visibleCount = 0;
+            let sourcesSet = new Set();
+            let datesSet = new Set();
+            
+            articleListItems.forEach(li => {
+                const matchesSource = sourceValue === 'all' || li.dataset.source.toLowerCase() === sourceValue;
+                const matchesDate = dateValue === 'all' || li.dataset.date === dateValue;
+                
+                if (matchesSource && matchesDate) {
+                    visibleCount++;
+                    sourcesSet.add(li.dataset.source);
+                    datesSet.add(li.dataset.date);
+                }
+            });
+            
+            let statsMessage = `Showing ${visibleCount} articles from ${sourcesSet.size} sources`;
+            if (datesSet.size > 1) {
+                statsMessage += ` across ${datesSet.size} days`;
+            } else if (datesSet.size === 1) {
+                statsMessage += ` for ${Array.from(datesSet)[0]}`;
+            }
+            
+            statsText.textContent = statsMessage;
+        }
+
+        function filterArticles() {
+            const sourceValue = sourceFilter.value.toLowerCase();
+            const dateValue = dateFilter.value;
+
+            articleListItems.forEach(li => {
+                const matchesSource = sourceValue === 'all' || li.dataset.source.toLowerCase() === sourceValue;
+                const matchesDate = dateValue === 'all' || li.dataset.date === dateValue;
+
+                if (matchesSource && matchesDate) {
+                    li.style.display = '';
+                } else {
+                    li.style.display = 'none';
+                }
+            });
+            
+            updateStats();
+            updateNavigationButtons();
+        }
+
+        function updateNavigationButtons() {
+            const currentDate = dateFilter.value;
+            const currentIndex = availableDates.indexOf(currentDate);
+            
+            // Update button states
+            prevDateBtn.disabled = currentDate === 'all' || currentIndex === 0;
+            nextDateBtn.disabled = currentDate === 'all' || currentIndex === availableDates.length - 1;
+            
+            // Check if today's date exists
+            const today = new Date().toISOString().split('T')[0];
+            todayBtn.disabled = !availableDates.includes(today);
+            
+            if (currentDate !== 'all' && availableDates.includes(today) && currentDate === today) {
+                todayBtn.textContent = 'Today ✓';
+            } else {
+                todayBtn.textContent = 'Today';
+            }
+        }
+
+        function navigateDate(direction) {
+            const currentDate = dateFilter.value;
+            if (currentDate === 'all') return;
+            
+            const currentIndex = availableDates.indexOf(currentDate);
+            let newIndex;
+            
+            if (direction === 'prev') {
+                newIndex = Math.max(0, currentIndex - 1);
+            } else {
+                newIndex = Math.min(availableDates.length - 1, currentIndex + 1);
+            }
+            
+            if (newIndex !== currentIndex) {
+                dateFilter.value = availableDates[newIndex];
+                filterArticles();
+            }
+        }
+
+        function goToToday() {
+            const today = new Date().toISOString().split('T')[0];
+            if (availableDates.includes(today)) {
+                dateFilter.value = today;
+                filterArticles();
+            }
+        }
+
+        // Event listeners
+        sourceFilter.addEventListener('change', filterArticles);
+        dateFilter.addEventListener('change', filterArticles);
+        prevDateBtn.addEventListener('click', () => navigateDate('prev'));
+        nextDateBtn.addEventListener('click', () => navigateDate('next'));
+        todayBtn.addEventListener('click', goToToday);
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.target.tagName.toLowerCase() === 'input' || e.target.tagName.toLowerCase() === 'textarea') {
+                return; // Don't interfere with form inputs
+            }
+            
+            if (e.key === 'ArrowLeft') {
+                e.preventDefault();
+                navigateDate('prev');
+            } else if (e.key === 'ArrowRight') {
+                e.preventDefault();
+                navigateDate('next');
+            } else if (e.key === 't' || e.key === 'T') {
+                e.preventDefault();
+                goToToday();
+            }
+        });
+
+        // Initialize
+        updateNavigationButtons();
+        updateStats();
+    </script>
+</body>
+
+</html>

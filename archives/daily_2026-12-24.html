@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>DevOps Digest - December 24, 2026</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        a {
+            color: #58a6ff;
+        }
+
+        a:hover {
+            color: #1f6feb;
+        }
+
+        .list-group-item {
+            background-color: #1e1e1e;
+            border-color: #2a2a2a;
+        }
+
+        .form-select {
+            background-color: #1e1e1e;
+            color: #e0e0e0;
+            border-color: #444;
+        }
+
+        .form-select option {
+            background-color: #1e1e1e;
+        }
+
+        .title {
+            color: #58a6ff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-5">
+        <h1 class="mb-4 text-center title">
+            
+                📊 Daily DevOps Digest - December 24, 2026
+            
+        </h1>
+        <p class="text-center text-muted">
+            
+                Top 25 articles selected for December 24, 2026
+            
+        </p>
+        
+        <!-- Navigation -->
+        <div class="mb-3 text-center">
+            
+            <a href="../index.html" class="btn btn-primary btn-sm me-2">📊 Current Digest</a>
+            <a href="../archives.html" class="btn btn-outline-secondary btn-sm me-2">📚 Browse Archives</a>
+            <a href="../history_report.html" class="btn btn-outline-secondary btn-sm">📊 Historical Report</a>
+            
+        </div>
+
+        
+        <!-- Date Filter with Enhanced Navigation (only for archive pages) -->
+        <div class="mb-3 text-center">
+            <label for="dateFilter" class="form-label me-2">Filter by date:</label>
+            <select id="dateFilter" class="form-select w-auto d-inline-block me-2">
+                <option value="all">All Dates (25 articles)</option>
+                
+                <option value="2026-12-24">2026-12-24 (25 articles)</option>
+                
+            </select>
+            <button id="prevDate" class="btn btn-outline-secondary btn-sm me-1" title="Previous Date">←</button>
+            <button id="nextDate" class="btn btn-outline-secondary btn-sm me-2" title="Next Date">→</button>
+            <button id="todayBtn" class="btn btn-outline-primary btn-sm" title="Today's Articles">Today</button>
+        </div>
+        
+
+        <!-- Quick Stats -->
+        <div class="mb-3 text-center">
+            <small class="text-muted">
+                <span id="statsText">
+                    
+                    Showing 25 total articles from 
+                    13 sources
+                    
+                    
+                </span>
+            </small>
+        </div>
+
+        <!-- Source Filter -->
+        <div class="mb-4 text-center">
+            <label for="sourceFilter" class="form-label me-2">Filter by source:</label>
+            <select id="sourceFilter" class="form-select w-auto d-inline-block">
+                <option value="all">All Sources</option>
+                
+                <option value="Amazon AWS">Amazon AWS</option>
+                
+                <option value="Cloudflare">Cloudflare</option>
+                
+                <option value="Docker">Docker</option>
+                
+                <option value="Dropbox Tech">Dropbox Tech</option>
+                
+                <option value="Engineering at Meta">Engineering at Meta</option>
+                
+                <option value="Hacker News">Hacker News</option>
+                
+                <option value="HashiCorp">HashiCorp</option>
+                
+                <option value="Kubernetes">Kubernetes</option>
+                
+                <option value="Lyft Engineering">Lyft Engineering</option>
+                
+                <option value="Microsoft Azure">Microsoft Azure</option>
+                
+                <option value="Netflix">Netflix</option>
+                
+                <option value="Slack Engineering">Slack Engineering</option>
+                
+                <option value="Spotify Engineering">Spotify Engineering</option>
+                
+            </select>
+        </div>
+
+        <ul class="list-group" id="articleList">
+            
+            <li class="list-group-item mb-2" data-source="HashiCorp" data-date="2026-12-24">
+                <a href="https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat" target="_blank" class="fw-bold text-decoration-none">
+                    [HashiCorp] Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations
+                </a>
+                <p class="mb-1 small text-light">Extending infrastructure orchestration with Terraform Stacks Terraform Stacks, introduced in Terraform Enterprise 2. This provides additional visibility when scaling deployments or performing infrastructure updates, reducing the risk of interrupting active Terraform runs.</p>
+                <small class="text-secondary">
+                    
+                    HashiCorp | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Slack Engineering" data-date="2026-12-24">
+                <a href="https://slack.engineering/slack-ai-the-path-to-multi-cloud/" target="_blank" class="fw-bold text-decoration-none">
+                    [Slack Engineering] Slack AI: The Path to Multi-Cloud
+                </a>
+                <p class="mb-1 small text-light">Over three years, we evolved from basic infrastructure to orchestrating a sophisticated multi-cloud architecture. The Attribution Challenge: Accurately tracking the cost per feature internally becomes significantly harder when workloads are shifting dynamically between clouds.</p>
+                <small class="text-secondary">
+                    
+                    Slack Engineering | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Slack Engineering" data-date="2026-12-24">
+                <a href="https://slack.engineering/from-ssh-to-rest-a-security-driven-modernization-of-slacks-emr-data-pipelines/" target="_blank" class="fw-bold text-decoration-none">
+                    [Slack Engineering] From SSH to REST: A Security-Driven Modernization of Slack’s EMR Data Pipelines
+                </a>
+                <p class="mb-1 small text-light">The Real Cost of SSH Potential security risks included: Direct SSH access to compute clusters increases the potential attack surface Key distribution and rotation across orchestration workers adds operational overhead Achieving fine-grained audit granularity typically requires correlating logs ac...</p>
+                <small class="text-secondary">
+                    
+                    Slack Engineering | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Netflix" data-date="2026-12-24">
+                <a href="https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss-c3aeaf49d8a4------2" target="_blank" class="fw-bold text-decoration-none">
+                    [Netflix] Isolating, observing and controlling AI agents
+                </a>
+                <p class="mb-1 small text-light">Our sandboxing strategy is deliberately layered and risk-tiered, designed to balance security with the productivity of the people using agents. Owners stay productive, and security improves without relying on them to author and maintain policy.</p>
+                <small class="text-secondary">
+                    
+                    Netflix | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Spotify Engineering" data-date="2026-12-24">
+                <a href="https://engineering.atspotify.com/2026/11/ai-product-management-at-spotify-a-view-from-three-angles/" target="_blank" class="fw-bold text-decoration-none">
+                    [Spotify Engineering] AI Product Management at Spotify: A View From Three Angles
+                </a>
+                <p class="mb-1 small text-light">Almost every article or podcast about product management and AI refers to "the AI PM" as one job. But what... The post AI Product Management at Spotify: A View From Three Angles appeared first on Spotify Engineering.</p>
+                <small class="text-secondary">
+                    
+                    Spotify Engineering | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Engineering at Meta" data-date="2026-12-24">
+                <a href="https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/" target="_blank" class="fw-bold text-decoration-none">
+                    [Engineering at Meta] Exploring AI-Assisted Privacy Vulnerability Discovery
+                </a>
+                <p class="mb-1 small text-light">Some privacy vulnerabilities are also security vulnerabilities; an access-control bypass that could expose private photos is both. The pipeline is also worth rerunning regularly because requirements and codebases change and new issues are filed.</p>
+                <small class="text-secondary">
+                    
+                    Engineering at Meta | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Engineering at Meta" data-date="2026-12-24">
+                <a href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/" target="_blank" class="fw-bold text-decoration-none">
+                    [Engineering at Meta] Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta
+                </a>
+                <p class="mb-1 small text-light">The Privacy Challenge At Meta, we aim to protect user privacy by, among other things, minimizing the exposure of IP addresses to Meta’s infrastructure. Apple leverages OHTTP in Private Cloud Compute to shield device identity from its server-side infrastructure.</p>
+                <small class="text-secondary">
+                    
+                    Engineering at Meta | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Amazon AWS" data-date="2026-12-24">
+                <a href="https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/" target="_blank" class="fw-bold text-decoration-none">
+                    [Amazon AWS] AWS is making a higher standard of security possible
+                </a>
+                <p class="mb-1 small text-light">This week at AWS re:Invent, we introduced new capabilities that help customers put this advantage to work.</p>
+                <small class="text-secondary">
+                    
+                    Amazon AWS | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="HashiCorp" data-date="2026-12-24">
+                <a href="https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access" target="_blank" class="fw-bold text-decoration-none">
+                    [HashiCorp] Boundary 1.2 secures and enforces guardrails for AI agent access
+                </a>
+                <p class="mb-1 small text-light">This is only the first step and will set the foundation to more advance security controls in subsequent releases. This determines what applications, hosts, services, and resources Boundary will permit or deny the agent to access.</p>
+                <small class="text-secondary">
+                    
+                    HashiCorp | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Kubernetes" data-date="2026-12-24">
+                <a href="https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/" target="_blank" class="fw-bold text-decoration-none">
+                    [Kubernetes] Kubernetes v1.38: Per-Pod PID Limits in Alpha
+                </a>
+                <p class="mb-1 small text-light">Infrastructure Pods such as monitoring agents, log collectors, and service mesh proxies that legitimately need more headroom. All containers share the limit: every container in the Pod draws from the same PID pool.</p>
+                <small class="text-secondary">
+                    
+                    Kubernetes | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Kubernetes" data-date="2026-12-24">
+                <a href="https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/" target="_blank" class="fw-bold text-decoration-none">
+                    [Kubernetes] Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta
+                </a>
+                <p class="mb-1 small text-light">The Beta brings improvements in elasticity, performance, observability and validation mechanisms of the feature. WorkloadWithDeployment (Alpha) on kube-apiserver and kube-controller-manager lets Deployments request these features through spec.</p>
+                <small class="text-secondary">
+                    
+                    Kubernetes | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-24">
+                <a href="https://blog.cloudflare.com/tepd-disaggregation/" target="_blank" class="fw-bold text-decoration-none">
+                    [Cloudflare] Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation
+                </a>
+                <p class="mb-1 small text-light">Our tokenizer service runs entirely on CPUs, while just four single-GPU encoder replicas support our entire production deployment. This allows us to tokenize the entire request and determine the KV cache hit before invoking the encoder service.</p>
+                <small class="text-secondary">
+                    
+                    Cloudflare | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Cloudflare" data-date="2026-12-24">
+                <a href="https://blog.cloudflare.com/global-rate-limiting/" target="_blank" class="fw-bold text-decoration-none">
+                    [Cloudflare] Introducing global rate limiting
+                </a>
+                <p class="mb-1 small text-light">However, when the rate limit is applied to other characteristics, such as API keys or session IDs, the lack of a global rate estimate is a problem. Our discovery service runs globally, collecting tiny fingerprints (hashes) of the counter keys.</p>
+                <small class="text-secondary">
+                    
+                    Cloudflare | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Dropbox Tech" data-date="2026-12-24">
+                <a href="https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp" target="_blank" class="fw-bold text-decoration-none">
+                    [Dropbox Tech] Shaping how AI tools save files: Building the MCP upload standard with Claude
+                </a>
+                <p class="mb-1 small text-light">MCP is a set of rules that lets an AI app ask another service to do something. The engineers building those apps could reuse their work to send files to other services that support the extension.</p>
+                <small class="text-secondary">
+                    
+                    Dropbox Tech | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Dropbox Tech" data-date="2026-12-24">
+                <a href="https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark" target="_blank" class="fw-bold text-decoration-none">
+                    [Dropbox Tech] How AI Protected helps creators share their work with an invisible watermark
+                </a>
+                <p class="mb-1 small text-light">We introduced it as part of the new Dropbox experience, where creators can add an invisible watermark to a copy of an image and keep the original untouched. Subtle gradients can be tricky, too, because small shifts can interrupt an otherwise smooth transition between shades.</p>
+                <small class="text-secondary">
+                    
+                    Dropbox Tech | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Lyft Engineering" data-date="2026-12-24">
+                <a href="https://eng.lyft.com/why-causality-is-hard-in-a-two-sided-market-aired-jun-13-2023-bf18dbdda78b?source=rss----25cd379abb8---4" target="_blank" class="fw-bold text-decoration-none">
+                    [Lyft Engineering] Why causality is hard in a two-sided market (aired Jun 13, 2023)
+                </a>
+                <p class="mb-1 small text-light">Correlation is easy to find in rideshare data. DJ unpacked why on The Analytics Power Hour.</p>
+                <small class="text-secondary">
+                    
+                    Lyft Engineering | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Lyft Engineering" data-date="2026-12-24">
+                <a href="https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422?source=rss----25cd379abb8---4" target="_blank" class="fw-bold text-decoration-none">
+                    [Lyft Engineering] How Lyft ships its ETA models (aired May 9, 2024)
+                </a>
+                <p class="mb-1 small text-light">Deeksha Goyal and Michael Sun explain what it takes to change the arrival-time predictions that pricing, matching and riders all rely on. Deeksha and Michael talked through how the team gets there with hosts Michael Berk and Ben Wilson.</p>
+                <small class="text-secondary">
+                    
+                    Lyft Engineering | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Lyft Engineering" data-date="2026-12-24">
+                <a href="https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224?source=rss----25cd379abb8---4" target="_blank" class="fw-bold text-decoration-none">
+                    [Lyft Engineering] From ETAs to dynamic pricing (aired Nov 4, 2024)
+                </a>
+                <p class="mb-1 small text-light">ML Engineer Rachita Naik explains where machine learning shows up in every Lyft ride, starting with the ETA you see in the app. Rachita walked through how they fit together with DataCamp’s Adel Nehme.</p>
+                <small class="text-secondary">
+                    
+                    Lyft Engineering | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Netflix" data-date="2026-12-24">
+                <a href="https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss-c3aeaf49d8a4------2" target="_blank" class="fw-bold text-decoration-none">
+                    [Netflix] Building a Real-Time Ads Entity Graph
+                </a>
+                <p class="mb-1 small text-light">Each entity gets its own Data Mesh pipeline (Netflix’s platform for data movement and processing pipelines). Federation already has a notion of an entity: a type with a key that lets any service resolve it.</p>
+                <small class="text-secondary">
+                    
+                    Netflix | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Microsoft Azure" data-date="2026-12-24">
+                <a href="https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/" target="_blank" class="fw-bold text-decoration-none">
+                    [Microsoft Azure] Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale
+                </a>
+                <p class="mb-1 small text-light">” For more than a decade, Microsoft and NVIDIA have worked together on AI infrastructure, from bringing supercomputing performance to the cloud to deploying NVIDIA rack-scale AI systems on Azure.</p>
+                <small class="text-secondary">
+                    
+                    Microsoft Azure | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Docker" data-date="2026-12-24">
+                <a href="https://www.docker.com/blog/docker-sandboxes-cline/" target="_blank" class="fw-bold text-decoration-none">
+                    [Docker] How to Use Docker Sandboxes with Cline
+                </a>
+                <p class="mb-1 small text-light">Key takeaways Cline’s auto-approve setting removes repeated tool prompts; Docker’s sandbox configuration controls resource access. Docker’s installation guide lists the requirements for supported platforms.</p>
+                <small class="text-secondary">
+                    
+                    Docker | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Hacker News" data-date="2026-12-24">
+                <a href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a" target="_blank" class="fw-bold text-decoration-none">
+                    OpenAI has banned composing music in Codex
+                </a>
+                <p class="mb-1 small text-light">Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 140 # Comments: 63</p>
+                <small class="text-secondary">
+                    
+                    Hacker News | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Hacker News" data-date="2026-12-24">
+                <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" target="_blank" class="fw-bold text-decoration-none">
+                    Jensen Huang says Nvidia will now be a frontier AI model company
+                </a>
+                <p class="mb-1 small text-light">Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 490 # Comments: 302</p>
+                <small class="text-secondary">
+                    
+                    Hacker News | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Hacker News" data-date="2026-12-24">
+                <a href="https://www.adriankrebs.ch/hn-lab-sentiment/" target="_blank" class="fw-bold text-decoration-none">
+                    Show HN: Tracking HN sentiment on AI labs and their models
+                </a>
+                <p class="mb-1 small text-light">Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 468 # Comments: 217</p>
+                <small class="text-secondary">
+                    
+                    Hacker News | 2026-12-24
+                    
+                </small>
+            </li>
+            
+            <li class="list-group-item mb-2" data-source="Amazon AWS" data-date="2026-12-24">
+                <a href="https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/" target="_blank" class="fw-bold text-decoration-none">
+                    [Amazon AWS] AWS helps agents do more with your data
+                </a>
+                <p class="mb-1 small text-light">New AWS innovations in databases, analytics, and business context help agents build and run applications at machine speed, query data quickly and economically, and understand how your business works. Amazon Athena powered by DuckDB, now in preview, is the first AWS analytics service built on DuckDB.</p>
+                <small class="text-secondary">
+                    
+                    Amazon AWS | 2026-12-24
+                    
+                </small>
+            </li>
+            
+        </ul>
+
+        <footer class="mt-5 text-center text-muted">
+            <small>Generated by <strong>digesting_feed</strong>.</small>
+        </footer>
+    </div>
+
+    <script>
+        const sourceFilter = document.getElementById('sourceFilter');
+        const dateFilter = document.getElementById('dateFilter');
+        const prevDateBtn = document.getElementById('prevDate');
+        const nextDateBtn = document.getElementById('nextDate');
+        const todayBtn = document.getElementById('todayBtn');
+        const statsText = document.getElementById('statsText');
+        const articleListItems = document.querySelectorAll('#articleList li');
+
+        // Get all unique dates from the filter options
+        const availableDates = Array.from(dateFilter.options)
+            .slice(1) // Skip "All Dates" option
+            .map(option => option.value)
+            .sort((a, b) => new Date(b) - new Date(a)); // Most recent first
+
+        function updateStats() {
+            const sourceValue = sourceFilter.value.toLowerCase();
+            const dateValue = dateFilter.value;
+            
+            let visibleCount = 0;
+            let sourcesSet = new Set();
+            let datesSet = new Set();
+            
+            articleListItems.forEach(li => {
+                const matchesSource = sourceValue === 'all' || li.dataset.source.toLowerCase() === sourceValue;
+                const matchesDate = dateValue === 'all' || li.dataset.date === dateValue;
+                
+                if (matchesSource && matchesDate) {
+                    visibleCount++;
+                    sourcesSet.add(li.dataset.source);
+                    datesSet.add(li.dataset.date);
+                }
+            });
+            
+            let statsMessage = `Showing ${visibleCount} articles from ${sourcesSet.size} sources`;
+            if (datesSet.size > 1) {
+                statsMessage += ` across ${datesSet.size} days`;
+            } else if (datesSet.size === 1) {
+                statsMessage += ` for ${Array.from(datesSet)[0]}`;
+            }
+            
+            statsText.textContent = statsMessage;
+        }
+
+        function filterArticles() {
+            const sourceValue = sourceFilter.value.toLowerCase();
+            const dateValue = dateFilter.value;
+
+            articleListItems.forEach(li => {
+                const matchesSource = sourceValue === 'all' || li.dataset.source.toLowerCase() === sourceValue;
+                const matchesDate = dateValue === 'all' || li.dataset.date === dateValue;
+
+                if (matchesSource && matchesDate) {
+                    li.style.display = '';
+                } else {
+                    li.style.display = 'none';
+                }
+            });
+            
+            updateStats();
+            updateNavigationButtons();
+        }
+
+        function updateNavigationButtons() {
+            const currentDate = dateFilter.value;
+            const currentIndex = availableDates.indexOf(currentDate);
+            
+            // Update button states
+            prevDateBtn.disabled = currentDate === 'all' || currentIndex === 0;
+            nextDateBtn.disabled = currentDate === 'all' || currentIndex === availableDates.length - 1;
+            
+            // Check if today's date exists
+            const today = new Date().toISOString().split('T')[0];
+            todayBtn.disabled = !availableDates.includes(today);
+            
+            if (currentDate !== 'all' && availableDates.includes(today) && currentDate === today) {
+                todayBtn.textContent = 'Today ✓';
+            } else {
+                todayBtn.textContent = 'Today';
+            }
+        }
+
+        function navigateDate(direction) {
+            const currentDate = dateFilter.value;
+            if (currentDate === 'all') return;
+            
+            const currentIndex = availableDates.indexOf(currentDate);
+            let newIndex;
+            
+            if (direction === 'prev') {
+                newIndex = Math.max(0, currentIndex - 1);
+            } else {
+                newIndex = Math.min(availableDates.length - 1, currentIndex + 1);
+            }
+            
+            if (newIndex !== currentIndex) {
+                dateFilter.value = availableDates[newIndex];
+                filterArticles();
+            }
+        }
+
+        function goToToday() {
+            const today = new Date().toISOString().split('T')[0];
+            if (availableDates.includes(today)) {
+                dateFilter.value = today;
+                filterArticles();
+            }
+        }
+
+        // Event listeners
+        sourceFilter.addEventListener('change', filterArticles);
+        dateFilter.addEventListener('change', filterArticles);
+        prevDateBtn.addEventListener('click', () => navigateDate('prev'));
+        nextDateBtn.addEventListener('click', () => navigateDate('next'));
+        todayBtn.addEventListener('click', goToToday);
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.target.tagName.toLowerCase() === 'input' || e.target.tagName.toLowerCase() === 'textarea') {
+                return; // Don't interfere with form inputs
+            }
+            
+            if (e.key === 'ArrowLeft') {
+                e.preventDefault();
+                navigateDate('prev');
+            } else if (e.key === 'ArrowRight') {
+                e.preventDefault();
+                navigateDate('next');
+            } else if (e.key === 't' || e.key === 'T') {
+                e.preventDefault();
+                goToToday();
+            }
+        });
+
+        // Initialize
+        updateNavigationButtons();
+        updateStats();
+    </script>
+</body>
+
+</html>
